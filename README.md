@@ -16,7 +16,7 @@ Here is a speculative proposal and architectural blueprint for a **Phytoremediat
 
 ## The Core Analogy: Phytoremediation vs. Telemetry Remediation
 
-![phytoremediation](.\images\phytoremediation.jpg)
+![phytoremediation](/images/phytoremediation.jpg)
 
 | Biological Term          | Computational Mapping        | Architecture Function                                        |
 | ------------------------ | ---------------------------- | ------------------------------------------------------------ |
